@@ -4,8 +4,6 @@ module GFReader
 
 
 using Mmap, UnalignedVectors, ProgressMeter
-import DataStructures
-
 
 export FragMatrix, FragMatrixPair, FragMatrixSingle, get_frags, chrom_lt, load_frag_matrix, totalfrags, 
        inc_meta_frag!, inc_meta_cut!, inc_meta_mid!,

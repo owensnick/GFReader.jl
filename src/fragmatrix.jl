@@ -146,10 +146,10 @@ end
 
 ### for single reads
 function estreadlength(F, nr=min(500, size(F, 2)))
-    readlengths = DataStructures.counter(Int)
+    readlengths = Dict{Int, Int}()
     for i = 1:nr
         readlength = F[2, i] - F[1, i] + 1
-        push!(readlengths, readlength)
+        readlengths[readlength] = get(readlengths, readlength, 0) + 1
     end
     rls = collect(keys(readlengths))
     c = [readlengths[k] for k in rls]

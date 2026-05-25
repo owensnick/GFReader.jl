@@ -4,13 +4,11 @@ version = "1.0.0-DEV"
 authors = ["Nick Owens <owensnick@gmail.com> and contributors"]
 
 [deps]
-DataStructures = "864edb3b-99cc-5e75-8d2d-829cb0a9cfe8"
 Mmap = "a63ad114-7e13-5084-954f-fe012c677804"
 ProgressMeter = "92933f4c-e287-5a05-a399-4b506db050ca"
 UnalignedVectors = "f306ff79-ba0f-5c52-9e7c-6e6505f53397"
 
 [compat]
-DataStructures = "0.19.4"
 Mmap = "1.11.0"
 ProgressMeter = "1.11.0"
 UnalignedVectors = "0.0.2"
